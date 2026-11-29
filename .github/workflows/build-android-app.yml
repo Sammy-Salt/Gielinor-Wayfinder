@@ -131,6 +131,10 @@ jobs:
           if grep -q "uses-permission: name='android.permission.INTERNET'" badging.txt; then echo "APK requests INTERNET"; exit 1; fi
           unzip -l "$APK" | grep -c "assets/public/" | xargs echo "bundled asset files:"
           unzip -l "$APK" | grep -q "assets/public/index.html"
+          echo "gz files in the APK: $(unzip -l "$APK" | grep -c '\.gz$'); in the bundle: $(find android-app/android/app/src/main/assets/public -name '*.gz' | wc -l)"
+          unzip -l "$APK" | grep "relationships/items/1357" || echo "relationships/items/1357.json.gz is NOT in the APK"
+          unzip -l "$APK" | grep "relationships/items/" | head -3
+          test "$(unzip -l "$APK" | grep -c '\.gz$')" = "$(find android-app/android/app/src/main/assets/public -name '*.gz' | wc -l)"
           unzip -l "$APK" | grep -q "assets/public/data/map/assets/0/8/35/31.png"
 
       - uses: actions/upload-artifact@v4
