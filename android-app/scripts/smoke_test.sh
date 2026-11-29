@@ -20,4 +20,11 @@ done
 grep -q "Total level" ui.xml 2>/dev/null || { grep -o 'text="[^"]*"' ui.xml | head -30; fail "home page text not found"; }
 adb logcat -d | grep -q "FATAL EXCEPTION" && fail "app crashed"
 adb exec-out screencap -p > screen.png || true
+
+if [ "${DEBUG_WEB:-false}" = "true" ]; then
+  PID=$(adb shell pidof "$PKG" | tr -d '\r')
+  echo "app pid: $PID"
+  adb forward tcp:9222 "localabstract:webview_devtools_remote_${PID}" || fail "cannot attach to the web view"
+  NODE_PATH="${DIAG_NODE_MODULES:-}" node "$(dirname "$0")/webview_diag.js" || fail "web view diagnostic failed"
+fi
 echo "SMOKE OK"
