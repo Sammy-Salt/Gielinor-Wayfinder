@@ -10,6 +10,12 @@ async function fetchJson(path,force){
   return r.json();
 }
 async function fetchGzipJson(path){
+  // The Android build tooling stores every .gz asset already decompressed under the name without ".gz".
+  if(globalThis.Capacitor?.isNativePlatform?.()&&path.endsWith('.gz')){
+    const plain=await fetch(ROOT+path.slice(0,-3),{cache:'default'});
+    if(!plain.ok)throw new Error(`Bundled data request failed: ${path.slice(0,-3)} (${plain.status})`);
+    return JSON.parse(await plain.text());
+  }
   const r=await fetch(ROOT+path,{cache:'default'});
   if(!r.ok)throw new Error(`Compressed data request failed: ${path} (${r.status})`);
   const bytes=await r.arrayBuffer();

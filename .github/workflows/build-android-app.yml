@@ -132,9 +132,10 @@ jobs:
           unzip -l "$APK" | grep -c "assets/public/" | xargs echo "bundled asset files:"
           unzip -l "$APK" | grep -q "assets/public/index.html"
           echo "gz files in the APK: $(unzip -l "$APK" | grep -c '\.gz$'); in the bundle: $(find android-app/android/app/src/main/assets/public -name '*.gz' | wc -l)"
-          unzip -l "$APK" | grep "relationships/items/1357" || echo "relationships/items/1357.json.gz is NOT in the APK"
-          unzip -l "$APK" | grep "relationships/items/" | head -3
-          test "$(unzip -l "$APK" | grep -c '\.gz$')" = "$(find android-app/android/app/src/main/assets/public -name '*.gz' | wc -l)"
+          unzip -l "$APK" | grep "relationships/items/1357.json" || echo "relationships/items/1357.json is NOT in the APK"
+          unzip -l "$APK" | grep -m3 "relationships/items/"
+          # AGP stores .gz assets decompressed without the extension; the app fetches that name when native.
+          test "$(unzip -l "$APK" | grep -c 'assets/public/data/relationships/items/.*\.json$')" -gt 500
           unzip -l "$APK" | grep -q "assets/public/data/map/assets/0/8/35/31.png"
 
       - uses: actions/upload-artifact@v4
