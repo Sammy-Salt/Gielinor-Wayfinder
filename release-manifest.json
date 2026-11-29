@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "release": "PASS31.82",
-  "buildId": "pass31.82-20261108-1",
+  "release": "PASS31.83",
+  "buildId": "pass31.83-20261108-1",
   "manifestExcludes": [
     "release-manifest.json",
     ".git"
@@ -16,8 +16,8 @@
       "bytes": 511
     },
     ".github/workflows/build-android-app.yml": {
-      "sha256": "78eb16aaf4d37de5f80cb8399260de48016d024b1e478db8514164f928b04b96",
-      "bytes": 6830
+      "sha256": "8232ad6d1c85d3a68641ff87d96a7b06439bc652c32e5251c3f948e63f84384e",
+      "bytes": 8389
     },
     ".github/workflows/ci.yml": {
       "sha256": "91b4512f99ad5253b3e604c3237be4ed165cc4c534bc16a94bc35686f4689b38",
@@ -64,8 +64,12 @@
       "bytes": 4489
     },
     "android-app/scripts/smoke_test.sh": {
-      "sha256": "c0619697d58c3b15efe1c2e934b93c4cd9c81d7079b8a669b748c662a0d4e9f7",
-      "bytes": 1299
+      "sha256": "8ade80969ecf43affb3612252423497b2917142338312589ba4fb108326bdb78",
+      "bytes": 1638
+    },
+    "android-app/scripts/webview_diag.js": {
+      "sha256": "34375f7c608aa73fd0ca1a930e3119676436fbf629bee60a7f3b6c7b692ca9b0",
+      "bytes": 2545
     },
     "android-app/signing/wayfinder-sideload.keystore": {
       "sha256": "9144271a32b5c0dcb11c7dd2830d7cb27c58bd7bfba44d4b08c8a47de3d129ab",
@@ -535,6 +539,10 @@
       "sha256": "0eb3db289b241f7a5c0860b9ff87e0133499e30bb79fb8ba161d31a55f168c17",
       "bytes": 653
     },
+    "docs/history/PASS31.83_ANDROID_GZ_DATA_FIX_2026-11-29.md": {
+      "sha256": "aad2c3a8e5d878d18857f5317f540dffd59dd02cb829df4a256f52aff649d234",
+      "bytes": 771
+    },
     "docs/history/SMITHING_ITEM_STATS_DATA_2026-11-07.md": {
       "sha256": "3ce4d27d4867deff98101787ae0e704b799c9d03dcb74d7fa6e8f0ab7cff428c",
       "bytes": 3492
@@ -640,7 +648,7 @@
       "bytes": 10795
     },
     "scripts/verify_project.py": {
-      "sha256": "3369f43edb90798d2dee7b1f6ff01c90e5087df626dd6628217d1f6b0473cfe3",
+      "sha256": "74a9d230772345d6cd3806ab6d7f2c6061cb105f8d9a9cc1498f30b2a8c7cffe",
       "bytes": 4535
     },
     "site/boss.html": {
@@ -756,7 +764,7 @@
       "bytes": 26295
     },
     "site/data/catalog-manifest.json": {
-      "sha256": "59d455c202ede2058f54b41ed55b387e782fd53328b1151e63934a7c7e9f9e2e",
+      "sha256": "109393f14b0b2ba868eae9e82e79788acce12d8ec26660b9146140e362c6a13d",
       "bytes": 1436
     },
     "site/data/clues.json": {
@@ -146892,7 +146900,7 @@
       "bytes": 4528
     },
     "site/js/core/app.js": {
-      "sha256": "b2b1bcbc28a81212523dc5c8886add1dbc52c0b6b4c1d12903e8ef71d2ba0625",
+      "sha256": "e032f581461b553389484c96054478e859b6b01cdc4b0671bdacaab545b542d2",
       "bytes": 215
     },
     "site/js/core/backup.js": {
@@ -146900,12 +146908,12 @@
       "bytes": 788
     },
     "site/js/core/config.js": {
-      "sha256": "7c596be235691c50d9621cf91a273256fa2b907a976f006d38619edde063d117",
+      "sha256": "039b50ba20f43969357713c93df080516600f1051b0b66d8c9fa4457ace1ac93",
       "bytes": 171
     },
     "site/js/core/data-service.js": {
-      "sha256": "580be244f4f9af5db3ce56f893c7c232c6347147f3a894d153baf50213ddc8bd",
-      "bytes": 2990
+      "sha256": "ef39b7afe7205d5262aff59d659a856dcb4f4d9fcc256b91a773072a978623fe",
+      "bytes": 3388
     },
     "site/js/core/events.js": {
       "sha256": "b12e479dd892029cb24a0a6e3d2ba15fd443eb48a70ed3d17c92717d6daa894a",
@@ -147204,11 +147212,11 @@
       "bytes": 2877
     },
     "site/release-manifest.json": {
-      "sha256": "403e8bed463a22c8e7dc147217520eba47acf6ef9691a034bc9963ea4da1c1f1",
+      "sha256": "7d02512d0d3b7b2d58e37d6f2e962db5f744c3e344eab3a43ed33d0e8fb27ae8",
       "bytes": 5507736
     },
     "site/release.json": {
-      "sha256": "809f7e4756ec964ee1dd6d663116b5b1bcd2c11da98332f8c82efaa0468d49c5",
+      "sha256": "3e7677316e2bd523bbfb0e04c81ad03e175dcb6043a038e4420dedf1e8e7e312",
       "bytes": 499
     },
     "site/site.css": {
@@ -147220,7 +147228,7 @@
       "bytes": 2973
     },
     "site/sw.js": {
-      "sha256": "61758b589d69ceeb33a2de4d9a9970e94706bb2558abaaa1a2e2cac433759258",
+      "sha256": "552d7436baecc8073fbebafa7edb887d5c8c83e2125b1f3e8996fab902ad1057",
       "bytes": 4557
     },
     "tests/fixtures/save_core_data.synthetic.json": {
@@ -147236,51 +147244,51 @@
       "bytes": 3263
     },
     "tests/test_pass31_18.py": {
-      "sha256": "ce7b3b92986e27fa4e1ba40d06f791ac06c2e9ef69b1ce27dbd048e736aa3d33",
+      "sha256": "b71a0b1d0a8013ea16c8bffde72760ca16cd42a11ae4bd6612b0a75c120f4052",
       "bytes": 3062
     },
     "tests/test_pass31_19.py": {
-      "sha256": "f2bb37c643b983f978758bde5f01cb7e7179d26cc8558d1ad195002a198de666",
+      "sha256": "69825a77913f205c71a7519e88451e746641919b79a441607bfe1c8b934b99e2",
       "bytes": 3087
     },
     "tests/test_pass31_20.py": {
-      "sha256": "1d1caa58f1734b62a8b6d12135ad76ef173db0cbc70fd56ad8797024217a9aab",
+      "sha256": "ca8ab9d316e6404b2f7ebe57439f18b0a8ad2fa247474f2119d005a8b9f08706",
       "bytes": 2757
     },
     "tests/test_pass31_21.py": {
-      "sha256": "a941e68afde9701b5acaec9186081605b4f5780ea964b6a4bcb7eb5eb0049a16",
+      "sha256": "df20cb40320e6da0d26a021e9f1ac64e64b9418a9f544899aa55921680fb1851",
       "bytes": 1842
     },
     "tests/test_pass31_22.py": {
-      "sha256": "b37d137e783559fe8283fcd90c575f9215179910b773220d33fe505d2d3abc0a",
+      "sha256": "cae091d2c9a3abdbb8128b6be1379b11cf76c0e7501cab6384cce7789b50eda9",
       "bytes": 1661
     },
     "tests/test_pass31_23.py": {
-      "sha256": "d6167b433e497f07924d1cc3f309adf25e350151715227cfa57792e1702403be",
-      "bytes": 2485
+      "sha256": "95b3a9619245c60d94aea3f99c3fcbf7b12a5abe7b2bffacb35f0b91bb6a08a5",
+      "bytes": 2491
     },
     "tests/test_pass31_24.py": {
-      "sha256": "b302df7d48e6fb61950b4903debb723efd4fb45f4778e1db19d2ec018698384a",
-      "bytes": 3142
+      "sha256": "7f98adf8ea73d3941c9adf52b120c00c689e6cbc6d47bfe10af2947d658ab784",
+      "bytes": 3148
     },
     "tests/test_pass31_25.py": {
       "sha256": "8a09acfe6981e469a2e5bd9a38f4b1fc718450b1fa0000e15efc50c4ddf4d182",
       "bytes": 1147
     },
     "tests/test_pass31_26.py": {
-      "sha256": "22222a2d9ab8096bdbd82dc431ea7a7ec9de7b69b4852fc8403475ed989f636b",
+      "sha256": "c3fe55d42ec8d59c1c3f4aabded90ceb577d263f82870e0ab1ce114ec13f39ad",
       "bytes": 1701
     },
     "tests/test_pass31_27.py": {
-      "sha256": "19b49f37128ab2d1ce26abe968d30f7c6d347013ba97bf83e9709d2040a109f0",
+      "sha256": "ac63032fb01a2529f7f0587b9467be90e326c42c8969d72334540d8b7ea0836b",
       "bytes": 1454
     },
     "tests/test_pass31_28.py": {
-      "sha256": "55faa9560dae1f31b83ab7f97fe51f251daea209675c40b18979c38b93571035",
+      "sha256": "b5efd7641fb824907fd37b27232c3304359ff3befba635b81f0427ce68bcef93",
       "bytes": 4339
     },
     "tests/test_pass31_29.py": {
-      "sha256": "7c7990d13fcbd60f5432dbfad30cfece3b86cabd8e8f1871a1477acecb5e5255",
+      "sha256": "b8a310d1c82aff0b3cff7aae3993efe56cabaa15d876b4ddec75c3fe12429adc",
       "bytes": 2877
     },
     "tests/test_pass31_32.py": {
@@ -147460,8 +147468,12 @@
       "bytes": 767
     },
     "tests/test_pass31_82.py": {
-      "sha256": "f312b7df456442dae294e185852854e796f124a8045e68cd5acf3a3d30929998",
-      "bytes": 1728
+      "sha256": "4a5cc53d47e4c369b6ce98fa06090fa3c1971a8ce3c4c4624634fa9a02154209",
+      "bytes": 1722
+    },
+    "tests/test_pass31_83.py": {
+      "sha256": "42a5c3edd82f647f28b9caeb825f04f49ccf071ae6a0b97f21dafafb71564f4b",
+      "bytes": 574
     }
   }
 }

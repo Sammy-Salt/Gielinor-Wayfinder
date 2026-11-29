@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "release": "PASS31.82",
-  "buildId": "pass31.82-20261108-1",
+  "release": "PASS31.83",
+  "buildId": "pass31.83-20261108-1",
   "manifestExcludes": [
     "release-manifest.json"
   ],
@@ -119,7 +119,7 @@
       "bytes": 26295
     },
     "data/catalog-manifest.json": {
-      "sha256": "59d455c202ede2058f54b41ed55b387e782fd53328b1151e63934a7c7e9f9e2e",
+      "sha256": "109393f14b0b2ba868eae9e82e79788acce12d8ec26660b9146140e362c6a13d",
       "bytes": 1436
     },
     "data/clues.json": {
@@ -146255,7 +146255,7 @@
       "bytes": 4528
     },
     "js/core/app.js": {
-      "sha256": "b2b1bcbc28a81212523dc5c8886add1dbc52c0b6b4c1d12903e8ef71d2ba0625",
+      "sha256": "e032f581461b553389484c96054478e859b6b01cdc4b0671bdacaab545b542d2",
       "bytes": 215
     },
     "js/core/backup.js": {
@@ -146263,12 +146263,12 @@
       "bytes": 788
     },
     "js/core/config.js": {
-      "sha256": "7c596be235691c50d9621cf91a273256fa2b907a976f006d38619edde063d117",
+      "sha256": "039b50ba20f43969357713c93df080516600f1051b0b66d8c9fa4457ace1ac93",
       "bytes": 171
     },
     "js/core/data-service.js": {
-      "sha256": "580be244f4f9af5db3ce56f893c7c232c6347147f3a894d153baf50213ddc8bd",
-      "bytes": 2990
+      "sha256": "ef39b7afe7205d5262aff59d659a856dcb4f4d9fcc256b91a773072a978623fe",
+      "bytes": 3388
     },
     "js/core/events.js": {
       "sha256": "b12e479dd892029cb24a0a6e3d2ba15fd443eb48a70ed3d17c92717d6daa894a",
@@ -146567,7 +146567,7 @@
       "bytes": 2877
     },
     "release.json": {
-      "sha256": "809f7e4756ec964ee1dd6d663116b5b1bcd2c11da98332f8c82efaa0468d49c5",
+      "sha256": "3e7677316e2bd523bbfb0e04c81ad03e175dcb6043a038e4420dedf1e8e7e312",
       "bytes": 499
     },
     "site.css": {
@@ -146579,7 +146579,7 @@
       "bytes": 2973
     },
     "sw.js": {
-      "sha256": "61758b589d69ceeb33a2de4d9a9970e94706bb2558abaaa1a2e2cac433759258",
+      "sha256": "552d7436baecc8073fbebafa7edb887d5c8c83e2125b1f3e8996fab902ad1057",
       "bytes": 4557
     }
   }
